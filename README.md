@@ -13,7 +13,7 @@ I'm bad at chess. ᓚᘏᗢ
 
 | White ⚪ | Black ⚫ | Result 🏆 |
 |:---:|:---:|:---:|
-| hydkiran | **KenHa** | win 🥇 |
+| **KenHa** | yaboykc25 | win 🥇 |
 
 <!--END_SECTION:chessStats-->
 
