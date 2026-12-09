@@ -13,7 +13,7 @@ I'm bad at chess. ᓚᘏᗢ
 
 | White ⚪ | Black ⚫ | Result 🏆 |
 |:---:|:---:|:---:|
-| josue081 | **KenHa** | checkmated ❌ |
+| sergisirvent | **KenHa** | resigned ❌ |
 
 <!--END_SECTION:chessStats-->
 
