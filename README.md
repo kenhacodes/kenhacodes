@@ -8,12 +8,12 @@ I'm bad at chess. ᓚᘏᗢ
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 899 | 672 | 898 |
+| Current | 899 | 697 | 906 |
 | Best | 1000 | 1000 | 1000 |
 
 | White ⚪ | Black ⚫ | Result 🏆 |
 |:---:|:---:|:---:|
-| **KenHa** | Feline_inspired | checkmated ❌ |
+| Borsugenio | **KenHa** | checkmated ❌ |
 
 <!--END_SECTION:chessStats-->
 
