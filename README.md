@@ -8,12 +8,12 @@ I'm bad at chess. ᓚᘏᗢ
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 899 | 697 | 899 |
+| Current | 899 | 696 | 899 |
 | Best | 1000 | 1000 | 1000 |
 
 | White ⚪ | Black ⚫ | Result 🏆 |
 |:---:|:---:|:---:|
-| CaptainSheeepy | **KenHa** | timeout ❌ |
+| Elv_77 | **KenHa** | timeout ❌ |
 
 <!--END_SECTION:chessStats-->
 
