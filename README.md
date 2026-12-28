@@ -13,7 +13,7 @@ I'm bad at chess. ᓚᘏᗢ
 
 | White ⚪ | Black ⚫ | Result 🏆 |
 |:---:|:---:|:---:|
-| **KenHa** | manuelitof6 | win 🥇 |
+| **KenHa** | SHIWA07 | timeout ❌ |
 
 <!--END_SECTION:chessStats-->
 
