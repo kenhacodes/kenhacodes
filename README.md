@@ -13,7 +13,7 @@ I'm bad at chess. ᓚᘏᗢ
 
 | White ⚪ | Black ⚫ | Result 🏆 |
 |:---:|:---:|:---:|
-| **KenHa** | SHIWA07 | timeout ❌ |
+| calebpiner | **KenHa** | win 🥇 |
 
 <!--END_SECTION:chessStats-->
 
